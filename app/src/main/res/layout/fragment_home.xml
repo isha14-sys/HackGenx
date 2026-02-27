@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Toolbar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:background="@color/steel_blue"
+            android:gravity="center_vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:text="Toilets"
+                android:textColor="@color/white"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content" />
+        </LinearLayout>
+
+        <!-- Section Title -->
+        <TextView
+            android:layout_margin="16dp"
+            android:text="Public Toilets"
+            android:textSize="18sp"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:textStyle="bold"/>
+
+        <!-- RecyclerView -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerToilets"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"/>
+
+        <!-- Notices -->
+        <TextView
+            android:layout_margin="16dp"
+            android:text="Notices"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Link Changes -->
+
+        <LinearLayout
+            android:layout_width="187dp"
+            android:layout_height="112dp"
+            android:layout_margin="16dp"
+            android:background="@drawable/card_light_blue"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="Notice message"
+                android:textColor="@color/royal_blue"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/btnPriority"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_margin="16dp"
+                android:backgroundTint="@color/navy"
+                android:text="Check Cleanliness"
+                android:textColor="@android:color/white" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_margin="16dp"
+            android:text="Link Changes"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <Button
+            android:id="@+id/btnOpenLink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Open Swachh Bharat Website"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/royal_blue"
+            android:textColor="@color/white"/>
+
+        <LinearLayout
+            android:layout_margin="16dp"
+            android:background="@drawable/bg_card"
+            android:padding="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:text="Tests changes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"/>
+
+            <LinearLayout
+                android:layout_marginTop="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:text="HIGH"
+                    android:textColor="@color/white"
+                    android:padding="8dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/royal_blue"
+                    android:background="@drawable/bg_status_button"/>
+
+                <TextView
+                    android:text="  10:30 AM"
+                    android:textColor="@color/black"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"/>
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

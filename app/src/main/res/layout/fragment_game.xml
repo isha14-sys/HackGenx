@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/game_gradient_bg">
+
+    <!-- Start Layout -->
+    <LinearLayout
+        android:id="@+id/startLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:text="🧼 CleanQuest"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+
+            android:layout_marginBottom="16dp"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"/>
+
+        <TextView
+            android:text="Clean the washroom in 45 seconds!"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:gravity="center"
+            android:textSize="16sp"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Start Challenge"
+            android:gravity="center"
+            android:backgroundTint="@color/dark_blue"
+            android:padding="12dp"/>
+    </LinearLayout>
+
+    <!-- Game Layout -->
+    <RelativeLayout
+        android:id="@+id/gameLayout"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/washroom_bg"/>
+
+        <TextView
+            android:id="@+id/tvTimer"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="⏳ 45"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_alignParentStart="true"
+            android:layout_margin="16dp"/>
+
+        <TextView
+            android:id="@+id/tvScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⭐ 0"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_alignParentEnd="true"
+            android:layout_margin="16dp"/>
+
+        <!-- Dirty Items -->
+        <ImageView
+            android:id="@+id/imgTrash"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/trash"
+            android:layout_margin="40dp"/>
+
+        <ImageView
+            android:id="@+id/imgSink"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/sink"
+            android:layout_alignParentEnd="true"
+            android:layout_margin="40dp"/>
+
+        <ImageView
+            android:id="@+id/imgTissue"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_alignParentBottom="true"
+            android:layout_margin="40dp"
+            android:src="@drawable/tissue"/>
+
+        <ImageView
+            android:id="@+id/imgMop"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_margin="40dp"
+            android:src="@drawable/mop"/>
+
+        <ImageView
+            android:id="@+id/imgSpray"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_centerInParent="true"
+            android:src="@drawable/spray"/>
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:max="5"
+            android:progress="0"
+            android:layout_width="match_parent"
+            android:layout_height="12dp"
+            android:layout_alignParentBottom="true"/>
+
+    </RelativeLayout>
+
+</FrameLayout>

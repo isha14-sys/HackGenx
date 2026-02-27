@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Civicsan</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string-array name="issue_types">
+        <item>Select Issue</item>
+        <item>Water Leakage</item>
+        <item>Dirty Toilet</item>
+        <item>Broken Door</item>
+        <item>No Water</item>
+        <item>Bad Smell</item>
+        <item>Other</item>
+    </string-array>
+</resources>

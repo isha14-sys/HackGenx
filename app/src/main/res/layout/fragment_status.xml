@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="16dp"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="8dp">
+
+
+        <!-- Horizontal 4 Circle Icons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:weightSum="4">
+
+            <!-- Child -->
+            <ImageView
+                android:id="@+id/iconChild"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_weight="1"
+                android:background="@drawable/circle_bg"
+                android:padding="15dp"
+                android:src="@drawable/ic_person"
+                android:scaleType="centerInside"/>
+
+            <!-- Pregnant -->
+            <ImageView
+                android:id="@+id/iconPregnant"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_weight="1"
+                android:background="@drawable/circle_bg"
+                android:padding="15dp"
+                android:src="@drawable/ic_pregnant_woman"
+                android:scaleType="centerInside"/>
+
+            <!-- Men -->
+            <ImageView
+                android:id="@+id/iconMen"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_weight="1"
+                android:background="@drawable/circle_bg"
+                android:padding="15dp"
+                android:src="@drawable/ic_person"
+                android:scaleType="centerInside"/>
+
+            <!-- Old Couple -->
+            <ImageView
+                android:id="@+id/iconOld"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_weight="1"
+                android:background="@drawable/circle_bg"
+                android:padding="15dp"
+                android:src="@drawable/ic_old_lady"
+                android:scaleType="centerInside"/>
+        </LinearLayout>
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="90dp"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Public Feedback"
+            android:textColor="@color/navy"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <!-- Big Average -->
+        <TextView
+            android:id="@+id/txtBigAverage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0.0"
+            android:textColor="@color/cerulean"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"/>
+
+        <RatingBar
+            android:id="@+id/avgRatingBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:numStars="5"
+            android:stepSize="0.5"
+            android:isIndicator="true"/>
+
+        <TextView
+            android:id="@+id/txtTotalReviews"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0 Reviews"
+            android:textColor="@color/cerulean"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Star Distribution -->
+        <ProgressBar
+            android:id="@+id/progress5"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:max="100"/>
+
+        <ProgressBar
+            android:id="@+id/progress4"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:max="100"
+            android:layout_marginTop="4dp"/>
+
+        <ProgressBar
+            android:id="@+id/progress3"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:max="100"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Mood -->
+        <TextView
+            android:id="@+id/txtMood"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="😊 No Data"
+            android:textColor="@color/cerulean"
+            android:layout_marginTop="10dp"
+            android:textSize="16sp"/>
+
+        <!-- User Input -->
+        <RatingBar
+            android:id="@+id/ratingBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:numStars="5"
+            android:stepSize="1"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/etFeedback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Write feedback..."
+            android:layout_marginTop="6dp"/>
+
+        <Button
+            android:id="@+id/btnSubmitFeedback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/navy"
+            android:text="Submit Feedback"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/txtRecentFeedback"
+            android:textColor="@color/cerulean"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recent Feedback: No feedback yet"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
